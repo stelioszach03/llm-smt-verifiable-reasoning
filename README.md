@@ -1,8 +1,10 @@
-# CEGVR — LLM candidates with SMT verification
+# CEGVR | Verifying language model outputs with Z3
 
 **[Live formal-verifier demo](https://stelioszach.com/demos/smt-verify/)** · **[Recorded pilot and raw evidence](artifacts/openrouter-pilot-v1/README.md)** · [Deployed adapter/UI source](https://github.com/stelioszach03/stelioszach-portfolio/tree/main/demo-services/smt-verify)
 
 A completed research prototype that asks whether solver feedback helps a language model produce valid assignments for formal constraint problems. A generator proposes candidates, Z3 checks the original constraints, and a bounded repair loop may return feedback. The public demo verifies supplied candidates without paid language-model generation.
+
+[Project timeline](TIMELINE.md) · [Portfolio](https://stelioszach.com/projects/#smt)
 
 ## Measured result
 
